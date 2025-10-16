@@ -8,16 +8,11 @@ This lab sets up a **3-node (1 controlplane - 2 worker ) Kubeadm Kubernetes clus
 
 Make sure the following tools are installed **on your host machine**:
 
-### Vagrant + VirtualBox
+### Vagrant + libvirt
 
-VirtualBox 7.1+ adds native support for Apple Silicon (ARM64).
+More info on libvirt: [https://libvirt.org/](https://libvirt.org/)
 
-- **Download manually from:**  
-  [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
-
-Please do **not** install via Homebrew, as it might be installing an older version that doesn't yet support ARM builds properly. 
-
-Then, continue with the vagrant installation
+Do the vagrant installation:
 
 ```bash
 # macOS (Homebrew)

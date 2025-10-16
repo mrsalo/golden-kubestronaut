@@ -3,6 +3,7 @@
 # The control plane node forwards the Kubernetes API port to the host machine.
 # Ansible is used to provision the cluster using the specified playbook and inventory.
 # The nodes are defined in a simple array for easy management and configuration.
+ENV['VAGRANT_DEFAULT_PROVIDER'] = 'libvirt'
 
 NODES = [
   { name: "controlplane", ip: "10.0.0.10" },
@@ -11,7 +12,7 @@ NODES = [
 ]
 
 Vagrant.configure("2") do |config|
-  config.vm.box = "bento/ubuntu-22.04"
+  config.vm.box = "generic/ubuntu2204"
 
   NODES.each do |node|
     config.vm.define node[:name] do |node_config|
